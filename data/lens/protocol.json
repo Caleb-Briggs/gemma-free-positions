@@ -1,0 +1,25 @@
+{
+  "question": "How close is each restricted J-lens readout to Full, globally and near the top of the ranking?",
+  "cohort": "All468 cached plain-render benchmark items; all3840 cached natural positions from320 evaluation documents. No effect-based exclusions.",
+  "layers": [
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ],
+  "boundary": "Hn after n completed blocks; J[n-1].",
+  "reader": "R_t=W_t J / ||W_t J||; no final learned gain. Vocabulary mean removed for full-vector geometry, which does not change rankings.",
+  "geometry": "Primary: example-specific R(h-mu) with Norm53 excluded. Compare each group response and Quiet+Late with the sum of all non-Norm groups. Secondary benchmark: actual R[mu+P_g(h-mu)] versus R h, including common offset and native Full Norm53.",
+  "scale": "Actual natural-size activations. Equivalently R diag(SD) times standardized activations; no additional division of reader columns or scalar RMS alignment.",
+  "fidelity": "Per-example cosine, unsquared relative L2 error, length ratio. Exact token-ID overlap at top1/5/10/20; fidelity is not semantic correctness.",
+  "head_margin": "Unsquared signed decomposition of mean score of Full ranks1-10 minus Full ranks11-20. Full chooses both fixed sets, then every group uses those same sets. Shared mean and Norm53 displayed separately. Positive full gap is by construction, not evidence of correctness.",
+  "summary": "Per-example first, then distributions by task family. Natural pooled summary weights positions equally; all documents have12 positions.",
+  "caveats": [
+    "H>40 masks are frozen earlier supports, not continuing functional partitions",
+    "Other is much larger; no special-mechanism inference",
+    "Reused caches, no new decoder run or paid compute"
+  ]
+}

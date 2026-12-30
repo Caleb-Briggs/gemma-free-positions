@@ -1,0 +1,91 @@
+{
+ "cities": [
+  "Atlanta",
+  "town",
+  "omitted",
+  "Boston",
+  "Philadelphia",
+  "Pittsburgh",
+  "Baltimore",
+  "Washington",
+  "Chicago",
+  "Minneapolis",
+  "Nashville",
+  "Charlotte",
+  "Raleigh",
+  "Miami",
+  "Portland",
+  "Denver",
+  "Dallas",
+  "Seattle",
+  "Milwaukee",
+  "Georgia",
+  "America"
+ ],
+ "probe": {
+  "Boston": [
+   "Harvard",
+   "Tufts"
+  ],
+  "Philadelphia": [
+   "Drexel",
+   "Villanova"
+  ],
+  "Pittsburgh": [
+   "Carnegie",
+   "Chatham"
+  ],
+  "Baltimore": [
+   "Johns",
+   "Morgan"
+  ],
+  "Washington": [
+   "Georgetown",
+   "Howard"
+  ],
+  "Chicago": [
+   "Northwestern",
+   "Loyola"
+  ],
+  "Minneapolis": [
+   "Augsburg",
+   "Carleton"
+  ],
+  "Nashville": [
+   "Vanderbilt",
+   "Belmont"
+  ],
+  "Charlotte": [
+   "Davidson",
+   "Queens"
+  ],
+  "Raleigh": [
+   "Duke",
+   "Meredith"
+  ],
+  "Miami": [
+   "Barry",
+   "Nova"
+  ],
+  "Portland": [
+   "Reed",
+   "Lewis"
+  ],
+  "Denver": [
+   "Regis",
+   "Colorado"
+  ],
+  "Dallas": [
+   "TCU",
+   "SMU"
+  ],
+  "Seattle": [
+   "Puget",
+   "UW"
+  ],
+  "Milwaukee": [
+   "Marquette",
+   "Carroll"
+  ]
+ }
+}

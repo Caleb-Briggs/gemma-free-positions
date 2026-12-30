@@ -1,0 +1,41 @@
+{
+  "model": "google/gemma-4-31B",
+  "local_checkpoint_revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+  "fit": "independent200",
+  "corpus": "FineWeb",
+  "passages": 200,
+  "run_id": "9854bb8ba5c6f9b205e9df309c62fd9b89741bcfd3b73236a26a810164cfba4c",
+  "source_positions_inclusive": [
+    16,
+    95
+  ],
+  "target_positions_inclusive": [
+    16,
+    127
+  ],
+  "axes": [
+    "H60 output before final RMSNorm",
+    "Hh input"
+  ],
+  "file_to_source": "Hhh.npy is post-block hh-1",
+  "reduction": "Sum target derivatives, average source positions, then average passages equally.",
+  "exported": "float32(sum_j[h-1]) / float32(200), already averaged",
+  "protocol": {
+    "model_config_sha256": "6a81841cad2b6ba06841e23c6afb5f0a27827bc12c64328ffa6338831a21267e",
+    "corpus_sha256": "aeeccc4304b301a98633747dd23a778868384f8cb0659839ca8c8244043520b5",
+    "tokens": 128,
+    "prefix": 16,
+    "tail": 32,
+    "drop_final_target": false,
+    "dim_batch": 36,
+    "vjp_mode": "replicated",
+    "attention": "sdpa",
+    "model_dtype": "bfloat16",
+    "row_and_gram_dtype": "float32",
+    "corpus_sum_dtype": "float64",
+    "endpoint": "post-block residual to final post-block residual, before final RMSNorm"
+  },
+  "collection_note": "The original run flagged unresolved BF16 sensitivity to batch size. These arrays reproduce the saved reader. A refit may differ.",
+  "code_snapshot": "7c22aae0854bce1b19604283ac87a76b616bba8f",
+  "reference": "First 48 windows of tier B, then disjoint B rows 1000-1095. BOS at 0. The second panel has no J-lens IDs."
+}

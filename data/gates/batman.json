@@ -1,0 +1,107 @@
+{
+  "columns": [
+    [
+      52,
+      19570
+    ],
+    [
+      53,
+      14362
+    ],
+    [
+      55,
+      10521
+    ],
+    [
+      56,
+      3193
+    ],
+    [
+      55,
+      5884
+    ]
+  ],
+  "rounded_gate_times_up": "viewgame.firing at 11:41:42 UTC, 19 December. Z scores rederived from H45 Late and the four fixed weight rows.",
+  "sites": [
+    {
+      "prefix": " I have loved Batman ever",
+      "lens": "Rock",
+      "winner": "since",
+      "p": 0.9965669512748718,
+      "responses": [
+        10,
+        21,
+        -18,
+        13,
+        -34
+      ],
+      "gate_z": [
+        2.643,
+        3.874,
+        2.933,
+        4.076
+      ],
+      "score": 3.9013
+    },
+    {
+      "prefix": "The game was developed by",
+      "lens": "Rock",
+      "winner": "Rock",
+      "p": 0.7519842386245728,
+      "responses": [
+        0,
+        0,
+        0,
+        0,
+        -20
+      ],
+      "gate_z": [
+        -0.47,
+        0.51,
+        -0.527,
+        1.221
+      ],
+      "score": 0.2116
+    },
+    {
+      "prefix": "Published in: 2",
+      "lens": "Joker",
+      "winner": "0",
+      "p": 0.9963787794113159,
+      "responses": [
+        11,
+        16,
+        -9,
+        5,
+        -1
+      ],
+      "gate_z": [
+        3.129,
+        3.879,
+        3.381,
+        3.871
+      ],
+      "score": 4.113
+    },
+    {
+      "prefix": "The main villain in the game is the",
+      "lens": "Joker",
+      "winner": "Joker",
+      "p": 0.9443066120147705,
+      "responses": [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "gate_z": [
+        0.01,
+        0.678,
+        -0.222,
+        0.612
+      ],
+      "score": 0.3113
+    }
+  ]
+}

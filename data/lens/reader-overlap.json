@@ -1,0 +1,1682 @@
+[
+  {
+    "H": 30,
+    "treatment": "native_zero",
+    "support": "NonNorm5323",
+    "mean_shared_top10": 0.8333333333333334,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "native_zero",
+    "support": "Quiet600",
+    "mean_shared_top10": 1.1666666666666667,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "native_zero",
+    "support": "Other4193",
+    "mean_shared_top10": 0.3333333333333333,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "native_zero",
+    "support": "Late530",
+    "mean_shared_top10": 1.1666666666666667,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 3
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "native_zero",
+    "support": "QuietLate1130",
+    "mean_shared_top10": 1.4166666666666667,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "centered_zero",
+    "support": "NonNorm5323",
+    "mean_shared_top10": 1.3333333333333333,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 6
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "centered_zero",
+    "support": "Quiet600",
+    "mean_shared_top10": 1.4166666666666667,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "centered_zero",
+    "support": "Other4193",
+    "mean_shared_top10": 0.8333333333333334,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "centered_zero",
+    "support": "Late530",
+    "mean_shared_top10": 0.5833333333333334,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "centered_zero",
+    "support": "QuietLate1130",
+    "mean_shared_top10": 1.1666666666666667,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "mean_restored",
+    "support": "NonNorm5323",
+    "mean_shared_top10": 0.8333333333333334,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "mean_restored",
+    "support": "Quiet600",
+    "mean_shared_top10": 1.3333333333333333,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "mean_restored",
+    "support": "Other4193",
+    "mean_shared_top10": 0.5833333333333334,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "mean_restored",
+    "support": "Late530",
+    "mean_shared_top10": 1.1666666666666667,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 30,
+    "treatment": "mean_restored",
+    "support": "QuietLate1130",
+    "mean_shared_top10": 1.5,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "native_zero",
+    "support": "NonNorm5323",
+    "mean_shared_top10": 3.1666666666666665,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 6
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "native_zero",
+    "support": "Quiet600",
+    "mean_shared_top10": 1.0833333333333333,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "native_zero",
+    "support": "Other4193",
+    "mean_shared_top10": 5.75,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "native_zero",
+    "support": "Late530",
+    "mean_shared_top10": 2.25,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "native_zero",
+    "support": "QuietLate1130",
+    "mean_shared_top10": 2.4166666666666665,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "centered_zero",
+    "support": "NonNorm5323",
+    "mean_shared_top10": 2.8333333333333335,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "centered_zero",
+    "support": "Quiet600",
+    "mean_shared_top10": 0.6666666666666666,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "centered_zero",
+    "support": "Other4193",
+    "mean_shared_top10": 6.0,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 6
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 4
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "centered_zero",
+    "support": "Late530",
+    "mean_shared_top10": 2.1666666666666665,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 6
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "centered_zero",
+    "support": "QuietLate1130",
+    "mean_shared_top10": 2.0833333333333335,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "mean_restored",
+    "support": "NonNorm5323",
+    "mean_shared_top10": 3.1666666666666665,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 6
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 2
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "mean_restored",
+    "support": "Quiet600",
+    "mean_shared_top10": 0.4166666666666667,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "mean_restored",
+    "support": "Other4193",
+    "mean_shared_top10": 3.5833333333333335,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 6
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 8
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 1
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "mean_restored",
+    "support": "Late530",
+    "mean_shared_top10": 2.4166666666666665,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 7
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  },
+  {
+    "H": 45,
+    "treatment": "mean_restored",
+    "support": "QuietLate1130",
+    "mean_shared_top10": 2.1666666666666665,
+    "per_item": [
+      {
+        "id": "br-ent-ath-ali",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "br-ent-mus-ma",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "atomic-26-symbol",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "b3-mh-eiffel-capital",
+        "shared_top10_tokens": 0
+      },
+      {
+        "id": "typo-February",
+        "shared_top10_tokens": 4
+      },
+      {
+        "id": "typo-people",
+        "shared_top10_tokens": 1
+      },
+      {
+        "id": "de-half-six",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "b3-ml-fr-color-blood",
+        "shared_top10_tokens": 3
+      },
+      {
+        "id": "pt-carnaval",
+        "shared_top10_tokens": 5
+      },
+      {
+        "id": "b3-as-vaccination",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-10-1",
+        "shared_top10_tokens": 2
+      },
+      {
+        "id": "br-proc-arith-5+1",
+        "shared_top10_tokens": 0
+      }
+    ]
+  }
+]

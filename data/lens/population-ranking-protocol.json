@@ -1,0 +1,23 @@
+{
+  "layers": [
+    30,
+    45,
+    50,
+    55,
+    59
+  ],
+  "n_positions": 3840,
+  "n_documents": 320,
+  "selection": "All original3840 positions; no new exclusions. Full population extension of prior24-position main natural panel.",
+  "conditions": [
+    "full",
+    "Quiet600",
+    "Late530",
+    "Other4193",
+    "QuietLate1130"
+  ],
+  "metric": "Exact top10 token-ID overlap with Full; this measures lexical readout fidelity, not correctness.",
+  "reuse": "H30/H45 Full and individual groups reused verbatim; only their Quiet+Late readouts newly computed. H50/H55/H59 all conditions computed.",
+  "paid_compute": false,
+  "new_model_inference": false
+}

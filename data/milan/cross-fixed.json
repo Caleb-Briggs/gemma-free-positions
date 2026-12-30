@@ -1,0 +1,48 @@
+{
+  "prefix": "Best shows from MMFW SS17 Day 1: Ports 1961 and DSquared2\nWant to stay up-to-date with the latest and greatest from",
+  "positions": [
+    30,
+    39
+  ],
+  "targets": [
+    "to",
+    " Milan"
+  ],
+  "model": "Gemma 4 31B base",
+  "max_relative_error": 0.0,
+  "method": "B57–59. Freeze all attention probabilities to the clean run. Omit the marked value contributions after softmax without renormalizing. Recompute all values, residuals and MLPs in each replica.",
+  "trials": [
+    {
+      "omit_up_to_hyphen": false,
+      "omit_hyphen_to_from": false,
+      "p": [
+        0.9970213770866394,
+        0.5263301134109497
+      ]
+    },
+    {
+      "omit_up_to_hyphen": true,
+      "omit_hyphen_to_from": false,
+      "p": [
+        0.0012619447661563754,
+        0.5173435807228088
+      ]
+    },
+    {
+      "omit_up_to_hyphen": false,
+      "omit_hyphen_to_from": true,
+      "p": [
+        0.9970213770866394,
+        0.3333430290222168
+      ]
+    },
+    {
+      "omit_up_to_hyphen": true,
+      "omit_hyphen_to_from": true,
+      "p": [
+        0.0012619447661563754,
+        0.3329097032546997
+      ]
+    }
+  ]
+}
