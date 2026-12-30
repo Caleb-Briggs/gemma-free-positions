@@ -1,5 +1,22 @@
 # Four MLP gates and vocabulary readouts
 
+## Why read a position in more than one way?
+
+In the volunteer article the apostrophe of `council’s` is a step away from a very easy next token. The [record for B:42:113](positions.md) looks like this.
+
+| Reading | Leading pieces, spaces preserved inside code spans |
+|---|---|
+| J-lens at H45 | ` volunteer`, ` Volunteer`, `Volunteer`, ` volunteering`, ` volunteers`, `volunteer` |
+| J-lens at H57 | ` gold`, ` Gold`, `Gold`, ` Bronze`, ` bronze`, `gold` |
+| Direct at H57 | ` gold`, ` Gold`, `Gold`, ` bronze`, ` Bronze`, `ゴールド` |
+| Actual next piece | `s` with 99.98% probability |
+
+What does it mean to read “volunteer” halfway through a computation? A direct vocabulary reading uses the coordinate directions the model reads at the very end. If a direction is routinely transformed by later blocks, its eventual consequences can look quite different from its current projection. A Jacobian describes how a small change at one point in the computation would propagate. The J-lens uses a **typical** transformation of that kind to help interpret a state.
+
+The saved fit averages over passages and source positions and sums effects across target positions. A direction that usually helps several later positions can therefore have a large reading. Which reader in *this* passage uses it, if any, is left unresolved. For comparison, the [timeshare record](later.md) includes the changes to each subsequent prediction when an earlier state is changed.
+
+The progression from volunteering to the grade of an award is a plausible interpretation of the apostrophe. There is a second observation here. Whatever process turns the last reading into `s` can still do so with 99.22% probability when late access to earlier text is restricted. The role of the late blocks includes deciding what to do with information already at the position.
+
 ## How the probe arose
 
 The original screen asked how much of a late MLP write could be attributed to variation already present in Late530 at H45 and carried through intervening layer scalars. For each neuron compare GeLU(g) × u with GeLU(g − gL) × (u − uL), where gL and uL are the carried contribution to gate and up. Multiply by the length of the down column with post-MLP gain, omitting norm-control dimensions, with normalization denominators frozen. This gives a within-layer ranking of a local algebraic change. A real edit can alter subsequent normalization, attention and other writes. See [the original algorithms](../reference/gates.md).

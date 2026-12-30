@@ -213,6 +213,46 @@ Keys include `tags`, `sites`
 
 Keys include `denominators`, `source_examples`, `handpicked`, `comparisons`, `under_other_scoring_rules`, `gate_correlations`, `p_active`, `above_3sd_without_winner_at_H57`, `single_gates`, `above_3sd_and_confident_keep_favorite_without_late_text`, `fresh_without_winner_at_H57`, `zero_differences_omitted_in_csv`, `definition`
 
+## later
+
+[Study guide](later.md)
+
+### [labels.json](../data/later/labels.json)
+
+Keys include `input`, `sha256`, `printed`
+
+### [readers.npz](../data/later/readers.npz)
+
+| Field | Shape | Type |
+|---|---|---|
+| `d` | 9 | int64 |
+| `t` | 9 | int64 |
+| `row` | 9 | int64 |
+| `ref` | 9 | int32 |
+| `F` | 9 | bool |
+| `focus` | 5 × 2 | int64 |
+| `ends` | 9 | int64 |
+| `arms` | 11 | <U10 |
+| `active` | 9 | int64 |
+| `other` | 9 × 11 | int64 |
+| `offset` | 10 | int64 |
+| `written` | 5876 × 11 | float32 |
+| `kl` | 5876 × 11 | float32 |
+| `held_ids` | 9 × 3 × 30 | int32 |
+| `held_rank` | 9 × 3 × 1 | int32 |
+| `winner` | 5876 × 11 | int32 |
+| `answers` | 9 | <U10 |
+| `lens` | 9 × 3 × 6 | <U11 |
+| `att0` | 3 × 11 × 32 × 503 | float16 |
+| `att1` | 3 × 11 × 32 × 963 | float16 |
+| `att2` | 3 × 11 × 32 × 915 | float16 |
+| `att3` | 3 × 11 × 32 × 421 | float16 |
+| `att4` | 3 × 11 × 32 × 181 | float16 |
+| `att5` | 3 × 8 × 32 × 512 | float16 |
+| `att6` | 3 × 8 × 32 × 999 | float16 |
+| `att7` | 3 × 7 × 32 × 420 | float16 |
+| `att8` | 3 × 7 × 32 × 962 | float16 |
+
 ## lens
 
 [Study guide](readers.md)
@@ -321,6 +361,25 @@ Keys include `model`, `source`, `prefix`, `rows`, `state_max_relative_error`, `l
 ### [visibility.json](../data/milan/visibility.json)
 
 Keys include `model`, `source`, `tokens`, `mask`, `max_error`, `state_error`, `results`
+
+## positions
+
+[Study guide](positions.md)
+
+### [jlens.npz](../data/positions/jlens.npz)
+
+| Field | Shape | Type |
+|---|---|---|
+| `jlens45` | 48 × 128 × 6 | int32 |
+| `jlens57` | 48 × 128 × 6 | int32 |
+
+### [pieces.json](../data/positions/pieces.json)
+
+54,287 entries.
+
+### [sites.csv](../data/positions/sites.csv)
+
+19,108 rows. `site`, `panel`, `doc`, `pos`, `input_id`, `favorite_id`, `p`, `z45`, `rank57`, `first57_id`, `class_b`, `idle_b`, `genre`, `mark417`, `screen_high`, `restart`, `four`, `switch`, `cause`, `trade`, `later`, `joint`, `words`, `kl`
 
 ## rank
 

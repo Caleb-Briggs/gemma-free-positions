@@ -1,7 +1,9 @@
 """Verify data integrity and recompute the saved-data analyses, no network or decoder."""
 
 from pathlib import Path
-import hashlib, subprocess, sys
+import hashlib
+import subprocess
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -22,7 +24,15 @@ def verify():
         if p.is_file() and not p.name.startswith(".")
     }
     print(len(listed), "data files pass SHA-256")
-    for name in ["populations", "readers", "switch", "cases", "titles"]:
+    for name in [
+        "populations",
+        "readers",
+        "switch",
+        "cases",
+        "titles",
+        "positions",
+        "later",
+    ]:
         p = ROOT / "scripts" / f"{name}.py"
         run = subprocess.run(
             [sys.executable, str(p)], capture_output=True, text=True, cwd=ROOT

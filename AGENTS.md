@@ -1,31 +1,26 @@
-# Answering questions about this archive
+# Working with the free-position archive
 
-Read [README](README.md) for the map. Start with the experiment and file that generate the number. Report the denominator, the selection and what a successful outcome measures. Return the file, fields, command and any new filters so the next person can check the result.
+The point of this project is to understand how Gemma organizes computation across a passage. A word can be easy to predict while its position is doing something quite specific for a later reader. The term “free” is an interpretation of that opportunity. Different studies saw different aspects of it.
 
-1. Inspect [the schema](docs/arrays.md) or `np.load(path, allow_pickle=False).files`. Use [the population guide](docs/populations.md) for selection, [the switch guide](docs/switch.md) for the intervention arms and [the reader guide](docs/readers.md) for lens conventions.
-2. Run the closest analysis and verify its archived result before modifying it. Scripts resolve paths from their own locations. A shell at the root can import them with `PYTHONPATH=scripts`. For a novel comparison, write a new small script or print an inline analysis. Keep archived data and original labels unchanged.
-3. When a conclusion rests on a high-scoring position, repeat the analysis with score alone, an outcome-independent comparison group or an appropriate control if possible. Say whether a contrast was chosen after seeing results. Preserve ambiguous and contrary cases. A held-out dataset helps with overfitting but cannot resolve a definition that measures the mechanism in question.
-4. Before joining two tables, check the document ID namespace and token offsets. The 48+96 B windows, 76 C discovery windows, 380 held-out windows and 204 genre windows are separate panels. Position indices include BOS at 0. The same input predicts the next token. A top prediction need not match the printed text.
-5. Count positions for local effects. For transfers, give both pair-weighted and source-weighted results when possible. Pairs reuse sources and recipients. For uncertainty, resample whole passages or groups of related prefixes. Report overlapping cohorts and sensitivity to outcomes with small denominators.
-6. Read the complete set of conditions for a case before inferring a mechanism. Retain token fragments, whitespace, punctuation and multilingual readings. Distinguish direct, Jacobian and copying-head readings. Never infer downstream use from a large reading alone. Avoid reconstructing a full KL divergence from a truncated top-k array. Use the stored full-vocabulary KL values.
-7. Model replays are optional. [Reproduction](docs/replay.md) lists local assets. Keep downloaded weights and large captures outside Git. The archive exporters expect a separate research tree. They are unnecessary for normal analysis.
+[The conceptual account](docs/ideas.md) connects the observations. [The first and second “the”](docs/later.md) follows a single position through an article, including what changes when the original state is put back. The accounts are starting points for understanding the evidence. Readers may have other interpretations.
 
-## A first follow-up
+## Following a position
 
-Which ordinary cases retained the same answer after the H49 intervention? This snippet identifies the 290 with early C2. All controls below refer to one position at a time.
+The primary key is a token occurrence in a particular window. Its input, its actual next-token prediction, its intermediate vocabulary readings, and its effects on other positions are distinct observations. Keep enough of the natural passage in view to make sense of the reader and what it has seen.
 
-```python
-import numpy as np
-a = np.load("data/cohort/panels.npz")
-b = np.load("data/cohort/restart.npz")
-idx = b["doc"], b["pos"]
-ordinary = (a["cls"][idx] == "O") & (a["p"][idx] >= 0.90)
-arm = list(b["names"]).index("F:C2@2")
-p = np.exp(b["lp"][:, :, 0])
-won = b["ids"][:, arm, 0] == b["ids"][:, 0, 0]
-rows = ordinary & won & (abs(p[:, arm] - p[:, 0]) < .05)
-print(rows.sum(), np.unique(b["doc"][rows]).size)
-print(np.column_stack([b["doc"][rows], b["pos"][rows]])[:10])
-```
+- [sites.csv](data/positions/sites.csv) maps sites to rows across nine archives. [Field guide](docs/positions.md) and [Python access](scripts/positions.py) cover typing, lookups, indexing and missing measurements. The original numerical arrays are the source for analysis.
+- The B and W namespaces are separate. So are the discovery and held-out confidence panels. The second B panel has a different numbering in the [public companion](docs/replay.md). Position zero is BOS. A reader at position t predicts the printed piece at t+1.
+- In [later outcomes](docs/later.md), each source has its own range of readers and valid interventions. The first row concerns its own prediction. Use `scripts.later.runs` for an unpadded view. The printed article is fixed across conditions.
+- [The data index](docs/arrays.md) gives fields and dimensions. `np.load(path, allow_pickle=False)` opens the arrays. The saved-data readers need only NumPy. [Model replay](docs/replay.md) is separate and requires other assets.
 
-For the paired late-cut controls use `F:C2`, which retains C2 from **H49** and gives 295 successes. [The distinction is consequential](docs/populations.md).
+## Interpreting a saved result
+
+When answering a conceptual question, explain what problem the position faces and what the measurement lets us infer about it. If an example has both an appealing reading and a measured effect, say how the two are related. It is useful to show where the explanation stops working. When answering a numerical question, give the relevant population, quantity, source file and fields. Distinguish archived results from new calculations and conjectures.
+
+- [Selection and C2](docs/populations.md) explains how the groups were formed. The high-score and H57-rank criteria differ across studies. Preserve historical labels. A large H57 rank is part of one selection, while the H49 replacement result comes from an intervention.
+- [Readers](docs/readers.md) distinguishes direct, Jacobian and copying-head readings. Keep fragments, punctuation and whitespace in the main ranking. Readings can suggest what a state carries. A specific recipient's reliance on that information requires separate evidence.
+- [Interventions](docs/switch.md) describes the changes to early head values, whole states and later access to previous words. Fixing attention weights when removing values and masking before softmax give different answers. The model's top choice, its probability for a designated token, and full-vocabulary KL in millinats also answer different questions.
+- Transfers reuse sources and destinations. A count of ordered pairs can differ substantially from one vote per source. Windows overlap across some of the analyses. Use the sharing structure when describing uncertainty.
+- Preserve the underlying observations, including ambiguous positions and failed edits. The archive stores the full-vocabulary KL where available. A saved top-k list cannot reconstruct it.
+
+The archive can be checked with `python scripts/verify.py`. Export tools need the original research tree. They are unnecessary for working with the published measurements. Keep external weights, full texts, credentials and temporary captures outside version control.

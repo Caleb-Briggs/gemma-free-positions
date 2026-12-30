@@ -2,17 +2,19 @@
 
 ## What “free” can mean
 
-The working hypothesis is that some positions can spend much of their computation on other work while an earlier position supplies the immediate answer. No single operational definition measures all of that.
+In a timeshare article, `the` before `essence` can lose nearly all its individual state at H49 and still predict the same answer. Losing access to earlier words in the last three blocks costs it almost the entire probability of that answer. At `ever` before `since`, both changes are easy to tolerate, even together. Both positions lead with a seemingly unrelated word at H57.
 
-| Study | Selection | What would be circular? |
-|---|---|---|
-| H45 gate probe | A continuous [score](readers.md), sometimes thresholded at 3 SD | Treating high alignment to those gate rows as fresh evidence for that alignment. The rows were found after looking at unusual H57 cases. |
-| Main likely free (F) vs ordinary (O) | Score, H57 rank, nonresting and confidence as below | Discovering a bad H57 rank in F or a good rank in O. The 23 intervention results are separate measurements. |
-| 380-window confidence study | Confidence and test-window eligibility, then split on retained probability under fixed attention | Reporting loss of confidence under the very same mute as an independent result. |
-| Independent switch | Separate word-start screen plus dependence on a late mask | Treating original loss of the top token under that mask as surprising. The early edit is still a test. See [details](switch.md). |
-| Synthetic Δ | Average H25 at positions selected by H45 alone | Treating a high-score average as pure evidence of a unique trust signal. It may contain anything correlated with the score. |
+This is the motivation for keeping several views of the same [positions](positions.md).
 
-A score that generalizes could directly track a mechanism controlling late attention. This possibility survives held-out validation. Stronger evidence comes from how the same position behaves under multiple interventions with the text unchanged.
+| View | What it tells us |
+|---|---|
+| [Four-gate score](readers.md) at H45 | How strongly a particular part of the state points toward opening four downstream gates. |
+| Rank at H57 | How visible the eventual answer is to a direct vocabulary reading with three blocks left. |
+| Replacement at H49 | How well the prefix and a small amount of local information can support the answer after much of this position's history is lost. |
+| Late attention restriction | How much the answer depends on access to earlier words at the end of this run. |
+| [Later readers](later.md) | What changes elsewhere in the passage when this position has a different history. |
+
+The main groups were selected partly by H57 rank, so the difference in rank is built in. The replacement and attention results were measured separately. The H45 score could itself pick up part of how Gemma controls late attention. This is one reason to keep the measurements continuous and make the cases outside both groups accessible.
 
 ## Recreate the two groups
 
